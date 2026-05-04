@@ -1,0 +1,23 @@
+# Claude Code local data
+.claude/
+
+# Copyrighted literature (PDFs)
+Literature/
+
+# Data directories (raw/interim data)
+Paper_Project/Data/Raw/
+Paper_Project/Data/Interim/
+
+# Temporary and discarded files
+Paper_Project/Results/temp/
+Paper_Project/Program/temp/
+Paper_Project/Program/discarded/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
